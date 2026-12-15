@@ -1,0 +1,53 @@
+{
+  "name": "dsh-memory-brain",
+  "version": "0.2.0",
+  "description": "把「脑内星图」用作独立 DSH 记忆插件：SQLite 三表 + 状态槽注入 + 检索",
+  "type": "module",
+  "main": "plugin/index.js",
+  "exports": {
+    ".": "./plugin/index.js",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "dsh-memory": "bin/memory.mjs",
+    "dsh-brain-viz": "bin/brain-viz.mjs"
+  },
+  "files": [
+    "plugin",
+    "lib",
+    "bin",
+    "seed",
+    "docs",
+    "viz",
+    "examples",
+    "cordis.patch.yml",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=22.5"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*"
+  },
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs",
+    "seed": "node test/make-seed.mjs",
+    "viz": "node bin/brain-viz.mjs"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "memory",
+    "sqlite",
+    "brain",
+    "plugin"
+  ]
+}

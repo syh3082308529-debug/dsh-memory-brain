@@ -1,0 +1,17 @@
+# dsh-memory-brain bundle patch
+#
+# 作为 bundle 安装时自动应用：把插件节点插进插件树。
+# 个性化配置请写在 profile 的 cordis.patch.yml，用同一个 id 覆盖：
+#
+#   - id: dsh-memory-brain
+#     name: dsh-memory-brain
+#     config:
+#       dbPath: 'C:/path/to/brain.db'
+#       injectContext: true
+
+- insert:
+    - id: dsh-memory-brain
+      name: dsh-memory-brain
+      config:
+        dbPath: ''
+        injectContext: true

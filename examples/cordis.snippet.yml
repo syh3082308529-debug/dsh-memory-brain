@@ -1,0 +1,7 @@
+# 覆盖 dsh-memory-brain bundle 的配置。
+# 把这段加到 DSH desktop profile 的 cordis.patch.yml：
+- id: dsh-memory-brain
+  name: dsh-memory-brain
+  config:
+    dbPath: 'C:/Users/<你>/qqdp/记忆/记忆库.db'
+    injectContext: true

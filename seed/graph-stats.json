@@ -1,0 +1,83 @@
+{
+  "generatedAt": "2026-11-19T05:16:31.900Z",
+  "note": "脱敏结构统计：只有数量、类型、关系、抽屉，不含任何名字/正文/聊天内容。",
+  "totals": {
+    "nodes": 2529,
+    "edges": 2504,
+    "drawers": 7
+  },
+  "byType": {
+    "event": 2433,
+    "rule": 40,
+    "session": 28,
+    "account": 7,
+    "person": 7,
+    "material": 5,
+    "promise": 5,
+    "fact": 4
+  },
+  "byRel": {
+    "happened_in": 2463,
+    "member_of": 29,
+    "alias_of": 7,
+    "promise_of": 5
+  },
+  "byEventSubtype": {
+    "chat": 2260,
+    "fact": 128,
+    "retro": 21,
+    "platform-feed": 8,
+    "diary": 6,
+    "note": 5,
+    "ruling": 4,
+    "platform": 1
+  },
+  "drawers": [
+    {
+      "brain": "控制中枢",
+      "types": "session",
+      "strategy": "state-slot:overwrite",
+      "capacity": 400
+    },
+    {
+      "brain": "语言中枢",
+      "types": "session,person",
+      "strategy": "always:full",
+      "capacity": 1600
+    },
+    {
+      "brain": "硬规则",
+      "types": "rule",
+      "strategy": "always:full",
+      "capacity": 1200
+    },
+    {
+      "brain": "海马体",
+      "types": "event,promise",
+      "strategy": "summary:one-line",
+      "capacity": 800
+    },
+    {
+      "brain": "运动输出",
+      "types": "session",
+      "strategy": "summary:quota",
+      "capacity": 120
+    },
+    {
+      "brain": "枕叶",
+      "types": "material",
+      "strategy": "search-only",
+      "capacity": 0
+    },
+    {
+      "brain": "颞叶",
+      "types": "event",
+      "strategy": "search-only",
+      "capacity": 0
+    }
+  ],
+  "ratios": {
+    "edgesPerNode": 0.99,
+    "eventShare": 0.96
+  }
+}
